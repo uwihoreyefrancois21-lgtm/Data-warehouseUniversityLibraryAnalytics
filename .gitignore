@@ -1,0 +1,5 @@
+python.venv/
+.venv/
+warehouse/
+backups/
+__pycache__/
